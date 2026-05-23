@@ -41,3 +41,38 @@ nano data.txt
 ```
 node bot.js
 ```
+
+---
+
+# JAY MINING (mining.thejaynetwork.com)
+- Pool   : `wss://api-pool.winnode.xyz` (winnode)
+- Chain  : Jay Network mainnet (`thejaynetwork`)
+- Token  : JAY (`ujay`, prefix `yjay`)
+- Reward : PPLNS, 50 JAY / block (fee pool 1.5%)
+
+## Install
+```
+npm install axios ws
+```
+
+## Submit address Jay Network
+```
+nano wallets.txt
+```
+Isi address Keplr wallet `yjay1...` per baris (maks 20 wallet, lebih = 403 ban IP).
+
+**Save gunakan `CTRL+X+Y lalu Enter`**
+
+## Run Mining
+```
+node mine.js
+```
+atau via npm:
+```
+npm run mine
+```
+
+## Catatan
+- Skrip ambil `ws-token` dari `https://mining.thejaynetwork.com/api/ws-token` lalu konek ke pool via WebSocket.
+- Stop dengan `CTRL+C`, skrip kirim `stop_mining` & cetak ringkasan reward.
+- Kalau IP kena Vercel checkpoint / pool 403, ganti VPS / pakai proxy.

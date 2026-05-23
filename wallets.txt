@@ -1,0 +1,7 @@
+# Isi address Jay Network (yjay1...) per baris.
+# Address bisa diambil dari Keplr wallet setelah set chain "thejaynetwork".
+# Maksimum 20 address (lebih dari ini = 403 ban IP dari pool).
+#
+# Contoh:
+# yjay1xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+# yjay1yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
