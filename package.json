@@ -1,0 +1,14 @@
+{
+  "name": "hunt-cpunk",
+  "version": "1.0.0",
+  "description": "Hunt cpunks + JAY mining (mining.thejaynetwork.com)",
+  "main": "bot.js",
+  "scripts": {
+    "mint": "node bot.js",
+    "mine": "node mine.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "ws": "^8.21.0"
+  }
+}
